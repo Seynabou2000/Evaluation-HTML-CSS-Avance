@@ -1,0 +1,454 @@
+/* ===========================
+   GLOBAL
+=========================== */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --yellow: #F5C518;
+  --orange: #F5A623;
+  --dark: #1C1C1E;
+  --teal: #1A7A6E;
+  --white: #FFFFFF;
+  --gray-bg: #f8f8f8;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fff;
+  color: var(--dark);
+  overflow-x: hidden;
+}
+
+/* ===========================
+   NAVBAR
+=========================== */
+.navbar {
+  background: var(--dark);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.nav-logo {
+  height: 40px;
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar .nav-link {
+  color: rgba(255,255,255,0.75) !important;
+  font-size: 0.83rem;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+  transition: color 0.2s;
+}
+
+.navbar .nav-link:hover {
+  color: var(--yellow) !important;
+}
+
+/* ===========================
+   HERO
+=========================== */
+.hero-section {
+  background: var(--dark);
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  padding: 40px 0 0;
+}
+
+.hero-left {
+  padding: 30px 20px 60px;
+}
+
+.hero-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  color: #fff;
+  line-height: 1.2;
+  margin-bottom: 2rem;
+  letter-spacing: -0.5px;
+}
+
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.btn-contact {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.82rem;
+  color: rgba(255,255,255,0.65);
+  text-decoration: none;
+  border-bottom: 1px solid rgba(255,255,255,0.25);
+  padding-bottom: 2px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.btn-contact:hover {
+  color: #fff;
+  border-color: rgba(255,255,255,0.6);
+}
+
+.btn-inscrire {
+  font-family: 'Poppins', sans-serif;
+  background: var(--teal);
+  color: #fff;
+  font-size: 0.83rem;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 10px 26px;
+  border-radius: 6px;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-inscrire:hover {
+  background: #156058;
+  color: #fff;
+  transform: translateY(-1px);
+}
+
+/* Hero right — actors image */
+.hero-right {
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+}
+
+.actors-img {
+  width: 100%;
+  max-width: 720px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+  margin-left: auto;
+}
+
+/* ===========================
+   SECTION YELLOW
+=========================== */
+.section-yellow {
+  background: var(--yellow);
+  padding: 64px 0;
+}
+
+.section-title-dark {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.3rem, 2.5vw, 1.85rem);
+  color: var(--dark);
+  margin-bottom: 8px;
+}
+
+.section-subtitle-dark {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.85rem;
+  color: rgba(28,28,30,0.6);
+  margin-bottom: 0;
+}
+
+/* Casting Cards */
+.casting-card {
+  /* background: #fff; */
+  border-radius: 10px;
+  padding: 26px 22px;
+  height: 100%;
+  box-shadow: 0 2px 14px rgba(0,0,0,0.07);
+  border-left: 4px solid transparent;
+  transition: transform 0.25s, box-shadow 0.25s;
+}
+
+.casting-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 30px rgba(0,0,0,0.12);
+}
+
+.casting-card.card-highlighted {
+  border-left-color: #E05A2B;
+}
+
+.casting-card h5 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: var(--dark);
+  margin-bottom: 12px;
+}
+
+.casting-card p {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.83rem;
+  line-height: 1.75;
+  color: #666;
+}
+
+/* ===========================
+   SECTION WHITE (STEPS)
+=========================== */
+.section-white {
+  /* background: #fff; */
+  background: #212121;
+
+  padding: 72px 0;
+}
+
+.step-label {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: white;
+  letter-spacing: 1.8px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.step-heading {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.97rem;
+  color: var(--dark);
+  margin-bottom: 10px;
+}
+
+.step-text {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.83rem;
+  line-height: 1.8;
+  color: #888;
+}
+
+/* ===========================
+   Comment maintenir SECTION
+=========================== */
+.section-cta {
+  background: var(--teal);
+  padding: 80px 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.section-cta::before {
+  content: '';
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: rgba(255,255,255,0.04);
+  border-radius: 50%;
+  top: -100px;
+  right: -80px;
+  pointer-events: none;
+}
+
+.section-cta::after {
+  content: '';
+  position: absolute;
+  width: 200px;
+  height: 200px;
+  background: rgba(255,255,255,0.03);
+  border-radius: 50%;
+  bottom: -60px;
+  left: 40%;
+  pointer-events: none;
+}
+
+.carla-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: #E05A2B;
+  color: #fff;
+  padding: 7px 20px;
+  border-radius: 30px;
+  margin-bottom: 22px;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.carla-arrow {
+  font-size: 0.8rem;
+}
+
+.cta-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.2rem, 2.5vw, 1.85rem);
+  color: #fff;
+  line-height: 1.3;
+  max-width: 580px;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.btn-cta-outline {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 500;
+  color: rgba(255,255,255,0.85);
+  border: 1px solid rgba(255,255,255,0.45);
+  padding: 10px 22px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: all 0.2s;
+}
+
+.btn-cta-outline:hover {
+  background: rgba(255,255,255,0.08);
+  color: #fff;
+  border-color: #fff;
+}
+
+.btn-cta-solid {
+  font-family: 'Poppins', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--dark);
+  background: var(--yellow);
+  padding: 10px 26px;
+  border-radius: 6px;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.btn-cta-solid:hover {
+  background: #d4a900;
+  color: var(--dark);
+  transform: translateY(-1px);
+}
+
+/* ===========================
+   FOOTER
+=========================== */
+footer {
+  background: var(--dark);
+  padding: 36px 0 20px;
+}
+
+.footer-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.footer-logo {
+  height: 42px;
+  width: auto;
+  object-fit: contain;
+}
+
+.footer-socials {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.social-link {
+  width: 36px;
+  height: 36px;
+  background: rgba(255,255,255,0.08);
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  transition: background 0.2s, transform 0.2s;
+  padding: 8px;
+}
+
+.social-link img {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  filter: brightness(0) invert(1);
+}
+
+.social-link:hover {
+  background: var(--yellow);
+  transform: translateY(-2px);
+}
+
+.social-link:hover img {
+  filter: brightness(0);
+}
+
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding-top: 18px;
+}
+
+.footer-copy {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+}
+
+.footer-links {
+  display: flex;
+  gap: 20px;
+}
+
+.footer-links a {
+  font-family: 'Nunito', sans-serif;
+  font-size: 0.78rem;
+  color: rgba(255,255,255,0.4);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--yellow);
+}
+
+/* ===========================
+   RESPONSIVE
+=========================== */
+@media (max-width: 991px) {
+  .hero-section {
+    padding: 40px 0 30px;
+    min-height: auto;
+  }
+  .hero-left {
+    padding: 20px 16px 30px;
+    text-align: center;
+  }
+  .hero-actions {
+    justify-content: center;
+  }
+  .actors-img {
+    max-width: 100%;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-yellow,
+  .section-white,
+  .section-cta {
+    padding: 44px 0;
+  }
+  .cta-title { font-size: 1.2rem; }
+  .footer-inner { flex-direction: column; align-items: flex-start; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+}
